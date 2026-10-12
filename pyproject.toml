@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=75,<81", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conditional-imputation-study"
+version = "0.3.0"
+description = "Conditional diffusion for multivariate time-series imputation"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "torch>=2.6,<3", "numpy==2.1.3", "pandas==2.2.3", "scipy==1.14.1",
+  "scikit-learn==1.5.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5", "ruff==0.11.13", "build==1.2.2.post1", "nbformat==5.10.4"]
+colab = ["pytest==8.3.5"]
+stage1 = ["wfdb==4.3.1", "pytest==8.3.5", "Jinja2==3.1.6"]
+
+[project.scripts]
+diffusion-imputation = "diffusion_imputation.cli:main"
+mdi-research = "diffusion_imputation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["diffusion_imputation", "diffusion_imputation.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/colab"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+
