@@ -1,0 +1,43 @@
+{
+  "study_id": "stage1-query-v1",
+  "seed": 17,
+  "pattern": "block",
+  "missing_rate": 0.5,
+  "query_mask": 0,
+  "channel": 0,
+  "context_quantile": 0.5,
+  "event_quantile": 0.75,
+  "reference_limit": 512,
+  "test_limit": 128,
+  "proxy_draws": 16,
+  "endpoint_draws": 16,
+  "mechanisms": [
+    "cell_mnar_positive",
+    "amplitude_selection"
+  ],
+  "reference_sources": [
+    "complete",
+    "diffusion"
+  ],
+  "feature_modes": [
+    "box",
+    "observable",
+    "interpolation",
+    "direct",
+    "diffusion"
+  ],
+  "bootstrap_repetitions": 1000,
+  "coverage_repetitions": 200,
+  "csdi": {
+    "updates": 2000,
+    "microbatch": 4,
+    "validation_records": 64,
+    "validate_every": 100,
+    "learning_rate": 0.001
+  },
+  "direct_predictor": {
+    "n_estimators": 64,
+    "min_samples_leaf": 8,
+    "max_features": "sqrt"
+  }
+}
