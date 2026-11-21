@@ -1,0 +1,27 @@
+{
+  "width": 192,
+  "layers": 6,
+  "heads": 8,
+  "patch_size": 10,
+  "diffusion_steps": 200,
+  "sampling_steps": 50,
+  "epochs": 150,
+  "learning_rate": 0.0003,
+  "effective_batch_size": 512,
+  "training_mask_seed": 6529,
+  "training_patterns": [
+    "entry",
+    "block",
+    "blackout",
+    "channel"
+  ],
+  "training_rates": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "training_masks_per_case": 16,
+  "unconditional_probability": 0.15
+}

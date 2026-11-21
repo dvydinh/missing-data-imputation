@@ -1,0 +1,36 @@
+{
+  "study_id": "generator-validation-v1",
+  "seed": 17,
+  "mask_seed": 1729,
+  "validation_seed": 20261216,
+  "validation_records": 256,
+  "checkpoint_records": 32,
+  "checkpoint_interval": 2000,
+  "gate_draws": 19,
+  "harness_draws": 39,
+  "time_rho": 0.9,
+  "lead_tolerance": 0.03,
+  "wiring_updates": 2000,
+  "updates": 12000,
+  "batch_size": 64,
+  "warmup_updates": 1000,
+  "peak_lr": 0.0005,
+  "final_lr": 0.0,
+  "ema_decay": 0.999,
+  "weight_decay": 0.0001,
+  "memory_margin": 1.25,
+  "max_generation_batch": 128,
+  "bootstrap_repeats": 2000,
+  "cohorts": {
+    "ptbxl": {
+      "shape": [12, 1000],
+      "prepare": "20261113T142714Z-92bfee2d",
+      "sha256": "e769666ef56b784231a02e2a7dc0e70fddd2f2d45f08146816a6662af6af5625"
+    },
+    "gas": {
+      "shape": [16, 256],
+      "prepare": "20261113T132012Z-5c6d714d",
+      "sha256": "359e27dca8bbd0a9737e9819efeb71d9c0c44939ee86a3b7dd2e210590cd6ba2"
+    }
+  }
+}
