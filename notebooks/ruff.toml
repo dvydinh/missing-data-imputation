@@ -1,0 +1,14 @@
+extend = "../pyproject.toml"
+
+# The Colab setup cell can supply REPO after the globals() check.
+builtins = ["REPO"]
+
+[format]
+exclude = ["*.ipynb", "workers/*.py"]
+
+[lint.per-file-ignores]
+"prerequisites/02_g0/*.ipynb" = ["E402", "I001"]
+"prerequisites/03_selection/*.ipynb" = ["E402", "I001"]
+# These files are byte-for-byte copies of the code embedded in the Colab runs.
+"workers/study.py" = ["E402", "E741", "I001"]
+"workers/tier_a.py" = ["F401", "I001"]
