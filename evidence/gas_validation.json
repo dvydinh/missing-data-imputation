@@ -1,0 +1,178 @@
+{
+  "release": "6e26c8fd2b592da6bf5b619d0e073338cc6a6a34dc637212133095e7a440123f",
+  "run": "28Z-20261220T102740Z-de0cb0a7",
+  "population": "UCI Gas validation only. All five seeds share windows, masks and evaluation noise.",
+  "imputation": {
+    "case": "block50",
+    "records": 128,
+    "draws": 39
+  },
+  "unconditional": {
+    "records_per_class": 512,
+    "repeats": 2
+  },
+  "equal_weight_means": {
+    "fair_crps": {
+      "original": 0.0049992102,
+      "trained_matched": 0.0051889507,
+      "trained_fine": 0.0047683554
+    },
+    "fair_energy": {
+      "original": 0.0067386815,
+      "trained_matched": 0.0069120362,
+      "trained_fine": 0.0064001255
+    },
+    "mse": {
+      "original": 8.0659318e-05,
+      "trained_matched": 9.0265058e-05,
+      "trained_fine": 8.4744088e-05
+    },
+    "mae": {
+      "original": 0.0064500601,
+      "trained_matched": 0.0067818521,
+      "trained_fine": 0.0064749636
+    },
+    "coverage50": {
+      "original": 0.29580231,
+      "trained_matched": 0.33577347,
+      "trained_fine": 0.37372894
+    },
+    "coverage80": {
+      "original": 0.51991501,
+      "trained_matched": 0.56897812,
+      "trained_fine": 0.64614487
+    },
+    "coverage90": {
+      "original": 0.63298111,
+      "trained_matched": 0.67935867,
+      "trained_fine": 0.77033768
+    },
+    "width90": {
+      "original": 0.015146662,
+      "trained_matched": 0.019111434,
+      "trained_fine": 0.022427734
+    },
+    "rms_change": {
+      "original": 0.0093716831,
+      "trained_matched": 0.0071183854,
+      "trained_fine": 0.0068464578
+    },
+    "level": {
+      "original": 0.30553674,
+      "trained_matched": 0.30306079,
+      "trained_fine": 0.30300601
+    },
+    "span": {
+      "original": 0.027442441,
+      "trained_matched": 0.022117629,
+      "trained_fine": 0.018042875
+    },
+    "correlation": {
+      "original": 0.75582156,
+      "trained_matched": 0.76043575,
+      "trained_fine": 0.5684966
+    },
+    "train_auc": {
+      "original": 0.99626465,
+      "trained_matched": 0.99687614,
+      "trained_fine": 0.99174538
+    },
+    "validation_auc": {
+      "original": 0.99999008,
+      "trained_matched": 0.99979477,
+      "trained_fine": 0.99906425
+    },
+    "control": {
+      "original": 0.47781219,
+      "trained_matched": 0.48870544,
+      "trained_fine": 0.49943161
+    },
+    "gap50_pp": {
+      "original": 20.419769,
+      "trained_matched": 16.422653,
+      "trained_fine": 12.627106
+    },
+    "gap80_pp": {
+      "original": 28.008499,
+      "trained_matched": 23.102188,
+      "trained_fine": 15.385513
+    },
+    "gap90_pp": {
+      "original": 26.701889,
+      "trained_matched": 22.064133,
+      "trained_fine": 12.966232
+    },
+    "mean_gap_pp": {
+      "original": 25.043386,
+      "trained_matched": 20.529658,
+      "trained_fine": 13.659617
+    }
+  },
+  "per_seed": {
+    "17": {
+      "updates": 32000,
+      "rms_change": {
+        "original": 0.00389411,
+        "trained_matched": 0.00401296,
+        "trained_fine": 0.00398962
+      },
+      "fair_crps": {
+        "original": 0.00490659,
+        "trained_matched": 0.00518538,
+        "trained_fine": 0.00476101
+      }
+    },
+    "29": {
+      "updates": 20000,
+      "rms_change": {
+        "original": 0.03010213,
+        "trained_matched": 0.02004524,
+        "trained_fine": 0.02008242
+      },
+      "fair_crps": {
+        "original": 0.00522285,
+        "trained_matched": 0.00526787,
+        "trained_fine": 0.00489905
+      }
+    },
+    "43": {
+      "updates": 38000,
+      "rms_change": {
+        "original": 0.00491102,
+        "trained_matched": 0.0030962,
+        "trained_fine": 0.00156689
+      },
+      "fair_crps": {
+        "original": 0.00498815,
+        "trained_matched": 0.00518392,
+        "trained_fine": 0.004737
+      }
+    },
+    "53": {
+      "updates": 32000,
+      "rms_change": {
+        "original": 0.00401141,
+        "trained_matched": 0.0042331,
+        "trained_fine": 0.0042981
+      },
+      "fair_crps": {
+        "original": 0.00492895,
+        "trained_matched": 0.0051403,
+        "trained_fine": 0.00469925
+      }
+    },
+    "67": {
+      "updates": 32000,
+      "rms_change": {
+        "original": 0.00393976,
+        "trained_matched": 0.00420443,
+        "trained_fine": 0.00429526
+      },
+      "fair_crps": {
+        "original": 0.00494952,
+        "trained_matched": 0.00516729,
+        "trained_fine": 0.00474546
+      }
+    }
+  }
+}

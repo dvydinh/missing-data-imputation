@@ -1,0 +1,56 @@
+{
+  "release": "6e26c8fd2b592da6bf5b619d0e073338cc6a6a34dc637212133095e7a440123f",
+  "design": "ce58ef6f90e41949c26a18ff91a7ffc6481244b84c027e6b1a1999bced06a0d6",
+  "core_and_grid_and_controls": {
+    "source": "Completed worker consoles, rounded to seven decimal places. Do not pool draft or incomplete runs.",
+    "runs": {
+      "A01": {
+        "run": "20261220T045410Z-b8ff2fe1",
+        "score_count": 152
+      },
+      "A02": {
+        "run": "20261220T044043Z-0266dd7f",
+        "score_count": 152
+      },
+      "A03": {
+        "run": "20261220T044746Z-887c08f9",
+        "score_count": 144
+      },
+      "A04": {
+        "run": "20261220T045748Z-c22e644d",
+        "score_count": 134
+      },
+      "A05": {
+        "run": "20261220T043422Z-d4e8abbe",
+        "score_count": 126
+      },
+      "A06": {
+        "run": "20261220T050028Z-c11c5d3b",
+        "score_count": 126
+      },
+      "A07": {
+        "run": "20261220T050539Z-1bf02a7e",
+        "score_count": 126
+      },
+      "A08": {
+        "run": "20261220T055158Z-a40a14c0",
+        "score_count": 126
+      },
+      "A09": {
+        "run": "20261220T053558Z-93b5d54e",
+        "score_count": 126
+      },
+      "A10": {
+        "run": "20261220T074628Z-d8fb9e74",
+        "score_count": 108
+      }
+    },
+    "export": "26A 20261220T100723Z-4e831489",
+    "source_zip_sha256": "488858c21267f371058a840b3de8b3decb30575a01c99b73152c9253bd0fac40"
+  },
+  "gas_validation_only": {
+    "source": "28Z console for validation only. Each seed used the same validation windows. A schedule change did not replace the course benchmark.",
+    "summary": "28Z-20261220T102740Z-de0cb0a7",
+    "summary_sha256": "c21a52cb7b72326ee98219a3339c407dd75dbf444a6c0ac57b203301bdbfbc85"
+  }
+}
