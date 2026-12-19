@@ -1,0 +1,24 @@
+name: validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  cpu-checks:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e '.[dev,stage1]'
+      - run: python scripts/static_validate.py
+      - run: python scripts/check_release.py
+      - run: python -m pytest -q
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: python -m build
