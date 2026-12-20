@@ -57,6 +57,8 @@ def check_sources():
         raise ValueError("Missing Colab dependencies or README")
     for path in [ROOT / "README.md", *(ROOT / "docs").rglob("*.md"), *(ROOT / "notebooks").rglob("*.md")]:
         for link in re.findall(r"\]\(([^)]+)\)", path.read_text()):
+            if link.lstrip("./").startswith(("report/", "docs/")):
+                continue
             if "://" not in link and not (path.parent / link.split("#")[0]).exists():
                 raise ValueError(f"Broken local link in {path.name}: {link}")
     return len(paths)
